@@ -1,0 +1,40 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/circle.png</file>
+        <file>img/conveyor.png</file>
+        <file>img/cutter.png</file>
+        <file>img/cutter_main.png</file>
+        <file>img/cutter_side.png</file>
+        <file>img/down_rectangle.png</file>
+        <file>img/eraser.png</file>
+        <file>img/left_rectangle.png</file>
+        <file>img/miner.png</file>
+        <file>img/receiver.png</file>
+        <file>img/receiver_content.png</file>
+        <file>img/receiver_edge.png</file>
+        <file>img/rectangle.png</file>
+        <file>img/right_rectangle.png</file>
+        <file>img/Ru------.png</file>
+        <file>img/--Ru----.png</file>
+        <file>img/----Ru--.png</file>
+        <file>img/------Ru.png</file>
+        <file>img/spinner.png</file>
+        <file>img/th.jpg</file>
+        <file>img/up_rectangle.png</file>
+        <file>img/upgrader.png</file>
+        <file>img/center.qrc</file>
+        <file>center.png</file>
+        <file>center1.jpg</file>
+        <file>img/cutter_complete.jpg</file>
+        <file>cutter_com.png</file>
+        <file>img/center1.png</file>
+        <file>1.bmp.jpg</file>
+        <file>img/center1.2.jpg</file>
+        <file>img/firstpass2.jpg</file>
+        <file>img/store.png</file>
+        <file>img/center2.png</file>
+        <file>img/center2.0.png</file>
+        <file>backgroundMusic.mp3</file>
+        <file>picture1.jpg</file>
+    </qresource>
+</RCC>

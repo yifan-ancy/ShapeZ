@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_game1_FILE D:/SelfCreatingFolder/QtProject/game1/build/Desktop_Qt_6_7_1_MinGW_64_bit-Debug/game1.exe)
+set(__QT_DEPLOY_TARGET_game1_RUNTIME_DLLS D:/SelfCreatingFolder/Qt/6.7.1/mingw_64/bin/Qt6Widgets.dll;D:/SelfCreatingFolder/Qt/6.7.1/mingw_64/bin/Qt6Multimedia.dll;D:/SelfCreatingFolder/Qt/6.7.1/mingw_64/bin/Qt6Gui.dll;D:/SelfCreatingFolder/Qt/6.7.1/mingw_64/bin/Qt6Network.dll;D:/SelfCreatingFolder/Qt/6.7.1/mingw_64/bin/Qt6Core.dll)
